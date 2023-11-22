@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace EntityRegistration.Application.Application
+namespace EntityRegistration.Application.Application.Interfaces.Repositories
 {
     public interface IRepository<T> where T : class
     {
