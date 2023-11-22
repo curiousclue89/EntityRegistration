@@ -11,7 +11,7 @@ namespace EntityRegistration.Sql.Queries
 
         public static string AllLegalPerson => "SELECT * FROM [LegalPerson] (NOLOCK)";
 
-        public static string LegalPersonById => "SELECT * FROM [LegalPerson] (NOLOCK) WHERE [Id] = @LegalPersonId";
+        public static string LegalPersonById => "SELECT * FROM [LegalPerson] (NOLOCK) WHERE [Id] = @Id";
 
         public static string AddLegalPerson =>
             @"INSERT INTO [LegalPerson] ([CNPJ], [FullName], [Email], [PhoneNumber]) 
@@ -23,8 +23,8 @@ namespace EntityRegistration.Sql.Queries
             [FullName] = @FullName, 
             [Email] = @Email, 
             [PhoneNumber] = @PhoneNumber
-        WHERE [Id] = @LegalPersonId";
+        WHERE [Id] = @Id";
 
-        public static string DeleteLegalPerson => "DELETE FROM [LegalPerson] WHERE [Id] = @LegalPersonId";
+        public static string DeleteLegalPerson => "DELETE FROM [LegalPerson] WHERE [Id] = @Id";
     }
 }
