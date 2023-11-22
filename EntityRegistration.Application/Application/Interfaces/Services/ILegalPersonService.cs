@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 
 namespace EntityRegistration.Application.Application.Interfaces.Services
 {
-    internal interface ILegalPersonService: IService<LegalPerson>
+    public interface ILegalPersonService: IService<LegalPerson>
     {
     }
 }
