@@ -10,5 +10,5 @@ no seu DB manager de preferencia
 caso esteja usando um editor de texto ou IDE externo ao Visual Studio
 no CMD da pasta raiz do projeto:
 
-  dotnet build .
+  dotnet build . \
   dotnet run .
