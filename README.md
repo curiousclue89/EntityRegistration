@@ -1,6 +1,6 @@
 # EntityRegistration
 
-#Setup do Projeto(necessaria intalação de instancia do SQL SERVER)
+#Setup do Projeto(necessaria instalação de instancia do SQL SERVER)
 
 Para Criar e Iniciar o banco de dados, rode o script localizado em "...\EntityRegistration\EntityRegistration.Sql\Scripts\Person.sql"
 no seu DB manager de preferencia
